@@ -1,3 +1,5 @@
+> **Archived.** This README listed tools that were never in the tree. The toys live as their own repos.
+
 # RustCoder Projects
 
 A collection of utility tools built with Rust, featuring both CLI and TUI (Terminal User Interface) applications.
